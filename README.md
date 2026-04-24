@@ -4,7 +4,7 @@ A minimal gruvbox theme for RMPC
 
 ## Preview
 
-![preview](./preview.png)
+![preview](./previews/preview.png)
 
 ## Install
 
